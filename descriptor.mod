@@ -1,12 +1,8 @@
-version="1.30.*"
-archive="mod/betterslavsmore.zip"
+version="1.0"
 tags={
-	"New Nations"
 	"Alternative History"
 	"Gameplay"
-	"Missions And Decisions"
+	"New Nations"
 }
-name="Better slavs: New nation (addon)"
-supported_version="1.30.4"
-path="/home/jmc/.local/share/Steam/steamapps/workshop/content/236850/bsnewcountries"
-remote_file_id="bsnewcountries"
+name="Better Slavic: Slavic Empire"
+supported_version="v1.37.1.0"

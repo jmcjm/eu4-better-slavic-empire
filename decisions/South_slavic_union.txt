@@ -12,7 +12,7 @@ country_decisions = {
 			NOT = { tag = SEM }
 			OR = {
 				primary_culture = serbian
-				primary_culture = Bosnian
+				primary_culture = bosnian
 				primary_culture = croatian
 				primary_culture = albanian
 				primary_culture = bulgarian

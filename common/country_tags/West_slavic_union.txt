@@ -1,0 +1,1 @@
+WSU = "countries/West_slavic_union.txt"
