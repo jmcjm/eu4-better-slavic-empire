@@ -51,9 +51,14 @@ country_decisions = {
 			# otherwise every Slavic AI claims the whole required area and refuses alliances.
 			OR = {
 				ai = no
-				tag = WSU
-				tag = ESU
-				tag = SSU
+				AND = {
+					adm_tech = 18
+					OR = {
+						tag = WSU
+						tag = ESU
+						tag = SSU
+					}
+				}
 			}
 		}
 		allow = {
