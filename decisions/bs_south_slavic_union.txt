@@ -45,7 +45,6 @@ country_decisions = {
 		}
 		effect = {
 			change_tag = SSU
-			swap_non_generic_missions = yes
 			on_change_tag_effect = yes
 			if = {
 				limit = { has_custom_ideas = no }

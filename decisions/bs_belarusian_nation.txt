@@ -52,7 +52,6 @@ country_decisions = {
 		}
 		effect = {
 			change_tag = BLR
-			swap_non_generic_missions = yes
 			on_change_tag_effect = yes
 			add_prestige = 30
 			set_capital = 276
