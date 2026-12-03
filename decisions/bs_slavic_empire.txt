@@ -1,0 +1,158 @@
+country_decisions = {
+
+	slavic_empire = {
+		major = yes
+		potential = {
+			NOT = { tag = HUN }
+			NOT = { tag = TEU }
+			NOT = { tag = PRU }
+			NOT = { tag = WAL }
+			NOT = { tag = BYZ }
+			NOT = { tag = VEN }
+			NOT = { tag = TUR }
+			NOT = { tag = TRA }
+			NOT = { tag = LIT }
+			NOT = { tag = CRI }
+			NOT = { tag = GLH }
+			NOT = { tag = NOG }
+			NOT = { has_country_flag = formed_se_flag }
+			OR = {
+				primary_culture = polish
+				primary_culture = czech
+				primary_culture = kashubian
+				primary_culture = schlesian
+				primary_culture = slovak
+				primary_culture = russian
+				primary_culture = novgorodian
+				primary_culture = ryazanian
+				primary_culture = byelorussian
+				primary_culture = ruthenian
+				primary_culture = serbian
+				primary_culture = bosnian
+				primary_culture = croatian
+				primary_culture = albanian
+				primary_culture = bulgarian
+				primary_culture = polish_new
+				primary_culture = czech_new
+				primary_culture = kashubian_new
+				primary_culture = schlesian_new
+				primary_culture = slovak_new
+				primary_culture = russian_new
+				primary_culture = novgorodian_new
+				primary_culture = ryazanian_new
+				primary_culture = byelorussian_new
+				primary_culture = ruthenian_new
+				primary_culture = serbian_new
+				primary_culture = bosnian_new
+				primary_culture = croatian_new
+				primary_culture = bulgarian_new
+			}
+			OR = {
+				ai = no
+				num_of_cities = 3
+			}
+		}
+		allow = {
+			poland_region = {
+				type = all
+				owned_by = ROOT
+			}
+			ruthenia_region = {
+				type = all
+				owned_by = ROOT
+			}
+			russia_region = {
+				type = all
+				owned_by = ROOT
+			}
+			adm_tech = 25
+			is_subject = no
+			is_at_war = no
+			NOT = { exists = SEM }
+			owns_core_province = 267
+			owns_core_province = 266
+			owns_core_province = 2970
+			owns_core_province = 162
+			owns_core_province = 154
+			owns_core_province = 1772
+			owns_core_province = 4236
+			owns_core_province = 4173
+			owns_core_province = 1766
+			owns_core_province = 3000
+			owns_core_province = 139
+			owns_core_province = 137
+			owns_core_province = 1826
+			owns_core_province = 152
+			owns_core_province = 4174
+			owns_core_province = 141
+			owns_core_province = 3002
+		}
+		effect = {
+			if = {
+				limit = {
+					is_part_of_hre = yes
+					is_elector = no
+					is_emperor = no
+				}
+				every_owned_province = {
+					limit = {
+						is_part_of_hre = yes
+					}
+					set_in_empire = no
+				}
+			}
+			change_tag = SEM
+			swap_non_generic_missions = yes
+			on_change_tag_effect = yes
+			if = {
+				limit = { has_custom_ideas = no }
+				country_event = { id = ideagroups.1 } #Swap Ideas
+			}
+			if = {
+				limit = { NOT = { government = monarchy } }
+				change_government = monarchy
+			}
+			set_government_rank = 3
+			if = {
+				limit = { has_updated_culture = { culture = slavic } }
+				bs_accept_culture = { culture = czech_new }
+				bs_accept_culture = { culture = polish_new }
+				bs_accept_culture = { culture = kashubian_new }
+				bs_accept_culture = { culture = schlesian_new }
+				bs_accept_culture = { culture = slovak_new }
+				bs_accept_culture = { culture = serbian_new }
+				bs_accept_culture = { culture = bosnian_new }
+				bs_accept_culture = { culture = croatian_new }
+				bs_accept_culture = { culture = bulgarian_new }
+				bs_accept_culture = { culture = russian_new }
+				bs_accept_culture = { culture = novgorodian_new }
+				bs_accept_culture = { culture = ryazanian_new }
+				bs_accept_culture = { culture = byelorussian_new }
+				bs_accept_culture = { culture = ruthenian_new }
+			}
+			else = {
+				bs_accept_culture = { culture = czech }
+				bs_accept_culture = { culture = polish }
+				bs_accept_culture = { culture = kashubian }
+				bs_accept_culture = { culture = schlesian }
+				bs_accept_culture = { culture = slovak }
+				bs_accept_culture = { culture = serbian }
+				bs_accept_culture = { culture = bosnian }
+				bs_accept_culture = { culture = croatian }
+				bs_accept_culture = { culture = bulgarian }
+				bs_accept_culture = { culture = russian }
+				bs_accept_culture = { culture = novgorodian }
+				bs_accept_culture = { culture = ryazanian }
+				bs_accept_culture = { culture = byelorussian }
+				bs_accept_culture = { culture = ruthenian }
+			}
+			bs_accept_culture = { culture = albanian }
+			add_prestige = 100
+			set_country_flag = formed_se_flag
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		ai_importance = 400
+	}
+}

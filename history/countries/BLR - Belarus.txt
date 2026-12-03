@@ -1,5 +1,6 @@
-government = feudal_monarchy
-primary_culture = Byelorussian
+government = monarchy
+add_government_reform = feudalism_reform
+primary_culture = byelorussian
 religion = orthodox
 technology_group = eastern
 unit_type = eastern

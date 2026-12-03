@@ -1,4 +1,6 @@
-government = administrative_monarchy
+government = monarchy
+add_government_reform = autocracy_reform
+government_rank = 2
 primary_culture = russian
 add_accepted_culture = novgorodian
 add_accepted_culture = ryazanian
@@ -6,3 +8,4 @@ add_accepted_culture = byelorussian
 add_accepted_culture = ruthenian
 religion = orthodox
 technology_group = eastern
+capital = 295 # Moskva

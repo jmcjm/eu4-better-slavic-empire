@@ -1,8 +1,11 @@
-government = administrative_monarchy
+government = monarchy
+add_government_reform = autocracy_reform
+government_rank = 2
 primary_culture = serbian
-add_accepted_culture = Bosnian
+add_accepted_culture = bosnian
 add_accepted_culture = croatian
 add_accepted_culture = albanian
 add_accepted_culture = bulgarian
 religion = catholic
 technology_group = eastern
+capital = 4239 # Belgrade

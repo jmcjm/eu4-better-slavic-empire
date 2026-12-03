@@ -1,0 +1,36 @@
+# Unit colours for the countries added by Better Slavic.
+
+# Belarus
+BLR = {
+	color1 = { 113 194 160 }
+	color2 = { 255 255 255 }
+	color3 = { 113 194 160 }
+}
+
+# East Slavic Union
+ESU = {
+	color1 = { 65 114 5 }
+	color2 = { 67 163 18 }
+	color3 = { 4 114 37 }
+}
+
+# Slavic Empire
+SEM = {
+	color1 = { 36 136 192 }
+	color2 = { 36 136 192 }
+	color3 = { 36 136 192 }
+}
+
+# South Slavic Union
+SSU = {
+	color1 = { 4 184 196 }
+	color2 = { 11 133 191 }
+	color3 = { 46 176 247 }
+}
+
+# West Slavic Union
+WSU = {
+	color1 = { 216 31 22 }
+	color2 = { 216 31 22 }
+	color3 = { 216 31 22 }
+}

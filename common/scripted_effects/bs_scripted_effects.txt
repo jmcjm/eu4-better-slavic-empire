@@ -1,0 +1,11 @@
+# Accepts a culture unless it is already the primary or an accepted culture.
+# Usage: bs_accept_culture = { culture = czech }
+bs_accept_culture = {
+	if = {
+		limit = {
+			NOT = { primary_culture = $culture$ }
+			NOT = { accepted_culture = $culture$ }
+		}
+		add_accepted_culture = $culture$
+	}
+}

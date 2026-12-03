@@ -1,8 +1,11 @@
-version="1.0"
+version="1.1"
 tags={
 	"Alternative History"
 	"Gameplay"
 	"New Nations"
 }
+dependencies={
+	"Better Slavic"
+}
 name="Better Slavic: Slavic Empire"
-supported_version="v1.37.1.0"
+supported_version="v1.37.*"

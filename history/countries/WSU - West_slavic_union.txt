@@ -1,4 +1,6 @@
-government = administrative_monarchy
+government = monarchy
+add_government_reform = autocracy_reform
+government_rank = 2
 primary_culture = polish
 add_accepted_culture = czech
 add_accepted_culture = kashubian
@@ -6,3 +8,4 @@ add_accepted_culture = schlesian
 add_accepted_culture = slovak
 religion = catholic
 technology_group = eastern
+capital = 262 # Krakow

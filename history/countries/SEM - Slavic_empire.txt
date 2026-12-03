@@ -1,0 +1,10 @@
+government = monarchy
+add_government_reform = autocracy_reform
+government_rank = 3
+primary_culture = russian
+add_accepted_culture = polish
+add_accepted_culture = czech
+add_accepted_culture = serbian
+religion = orthodox
+technology_group = eastern
+capital = 295 # Moskva

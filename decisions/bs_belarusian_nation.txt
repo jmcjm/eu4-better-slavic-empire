@@ -1,0 +1,86 @@
+country_decisions = {
+
+	belarusian_nation = {
+		major = yes
+		potential = {
+			NOT = { tag = MOS }
+			NOT = { tag = RUS }
+			NOT = { tag = LIT }
+			NOT = { tag = POL }
+			NOT = { tag = PLC }
+			NOT = { tag = BLR }
+			NOT = { tag = SEM }
+			NOT = { has_country_flag = formed_byelorussian_flag }
+			OR = {
+				primary_culture = byelorussian
+				primary_culture = byelorussian_new
+			}
+			OR = {
+				ai = no
+				num_of_cities = 3
+			}
+		}
+		provinces_to_highlight = {
+			OR = {
+				province_id = 276	# Minsk
+				province_id = 278
+				province_id = 275
+				province_id = 4246
+				province_id = 4115
+				province_id = 1941
+				province_id = 4242
+			}
+			OR = {
+				NOT = { owned_by = ROOT }
+				NOT = { is_core = ROOT }
+			}
+		}
+		allow = {
+			adm_tech = 13
+			is_subject = no
+			is_at_war = no
+			is_free_or_tributary_trigger = yes
+			is_nomad = no
+			NOT = { exists = BLR }
+			owns_core_province = 276
+			owns_core_province = 278
+			owns_core_province = 275
+			owns_core_province = 4246
+			owns_core_province = 4115
+			owns_core_province = 1941
+			owns_core_province = 4242
+		}
+		effect = {
+			change_tag = BLR
+			swap_non_generic_missions = yes
+			on_change_tag_effect = yes
+			add_prestige = 30
+			set_capital = 276
+			if = {
+				limit = { has_custom_ideas = no }
+				country_event = { id = ideagroups.1 } #Swap Ideas
+			}
+			if = {
+				limit = { NOT = { government = monarchy } }
+				change_government = monarchy
+			}
+			if = {
+				limit = { has_reform = principality }
+				add_government_reform = autocracy_reform
+			}
+			if = {
+				limit = { NOT = { government_rank = 2 } }
+				set_government_rank = 2
+			}
+			set_country_flag = formed_byelorussian_flag
+			add_country_modifier = {
+				name = "centralization_modifier"
+				duration = 7300
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		ai_importance = 400
+	}
+}

@@ -1,0 +1,97 @@
+country_decisions = {
+
+	west_slavic_union = {
+		major = yes
+		potential = {
+			NOT = { tag = MOS }
+			NOT = { tag = RUS }
+			NOT = { tag = HUN }
+			NOT = { tag = TEU }
+			NOT = { tag = PRU }
+			NOT = { tag = BLR }
+			NOT = { tag = SEM }
+			NOT = { tag = WSU }
+			OR = {
+				primary_culture = polish
+				primary_culture = czech
+				primary_culture = kashubian
+				primary_culture = schlesian
+				primary_culture = slovak
+				primary_culture = polish_new
+				primary_culture = czech_new
+				primary_culture = kashubian_new
+				primary_culture = schlesian_new
+				primary_culture = slovak_new
+			}
+			OR = {
+				ai = no
+				num_of_cities = 3
+			}
+		}
+		allow = {
+			adm_tech = 16
+			is_subject = no
+			is_at_war = no
+			NOT = { exists = WSU }
+			owns_core_province = 257
+			owns_core_province = 43
+			owns_core_province = 266
+			owns_core_province = 1772
+			owns_core_province = 254
+			owns_core_province = 264
+			owns_core_province = 162
+			owns_core_province = 267
+			owns_core_province = 265
+		}
+		effect = {
+			if = {
+				limit = {
+					is_part_of_hre = yes
+					is_elector = no
+					is_emperor = no
+				}
+				every_owned_province = {
+					limit = {
+						is_part_of_hre = yes
+					}
+					set_in_empire = no
+				}
+			}
+			change_tag = WSU
+			swap_non_generic_missions = yes
+			on_change_tag_effect = yes
+			if = {
+				limit = { has_custom_ideas = no }
+				country_event = { id = ideagroups.1 } #Swap Ideas
+			}
+			if = {
+				limit = { NOT = { government = monarchy } }
+				change_government = monarchy
+			}
+			if = {
+				limit = { NOT = { government_rank = 2 } }
+				set_government_rank = 2
+			}
+			if = {
+				limit = { has_updated_culture = { culture = slavic } }
+				change_primary_culture = polish_new
+				bs_accept_culture = { culture = czech_new }
+				bs_accept_culture = { culture = kashubian_new }
+				bs_accept_culture = { culture = schlesian_new }
+				bs_accept_culture = { culture = slovak_new }
+			}
+			else = {
+				change_primary_culture = polish
+				bs_accept_culture = { culture = czech }
+				bs_accept_culture = { culture = kashubian }
+				bs_accept_culture = { culture = schlesian }
+				bs_accept_culture = { culture = slovak }
+			}
+			add_prestige = 65
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		ai_importance = 400
+	}
+}

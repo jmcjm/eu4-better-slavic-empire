@@ -1,0 +1,83 @@
+country_decisions = {
+
+	south_slavic_union = {
+		major = yes
+		potential = {
+			NOT = { tag = HUN }
+			NOT = { tag = WAL }
+			NOT = { tag = BYZ }
+			NOT = { tag = VEN }
+			NOT = { tag = TUR }
+			NOT = { tag = TRA }
+			NOT = { tag = SEM }
+			NOT = { tag = SSU }
+			OR = {
+				primary_culture = serbian
+				primary_culture = bosnian
+				primary_culture = croatian
+				primary_culture = albanian
+				primary_culture = bulgarian
+				primary_culture = serbian_new
+				primary_culture = bosnian_new
+				primary_culture = croatian_new
+				primary_culture = bulgarian_new
+			}
+			OR = {
+				ai = no
+				num_of_cities = 3
+			}
+		}
+		allow = {
+			adm_tech = 16
+			is_subject = no
+			is_at_war = no
+			NOT = { exists = SSU }
+			owns_core_province = 1826
+			owns_core_province = 152
+			owns_core_province = 3002
+			owns_core_province = 1766
+			owns_core_province = 4174
+			owns_core_province = 159
+			owns_core_province = 2750
+			owns_core_province = 4173
+			owns_core_province = 137
+			owns_core_province = 2746
+		}
+		effect = {
+			change_tag = SSU
+			swap_non_generic_missions = yes
+			on_change_tag_effect = yes
+			if = {
+				limit = { has_custom_ideas = no }
+				country_event = { id = ideagroups.1 } #Swap Ideas
+			}
+			if = {
+				limit = { NOT = { government = monarchy } }
+				change_government = monarchy
+			}
+			if = {
+				limit = { NOT = { government_rank = 2 } }
+				set_government_rank = 2
+			}
+			if = {
+				limit = { has_updated_culture = { culture = slavic } }
+				change_primary_culture = serbian_new
+				bs_accept_culture = { culture = bosnian_new }
+				bs_accept_culture = { culture = croatian_new }
+				bs_accept_culture = { culture = bulgarian_new }
+			}
+			else = {
+				change_primary_culture = serbian
+				bs_accept_culture = { culture = bosnian }
+				bs_accept_culture = { culture = croatian }
+				bs_accept_culture = { culture = bulgarian }
+			}
+			bs_accept_culture = { culture = albanian }
+			add_prestige = 65
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		ai_importance = 400
+	}
+}
