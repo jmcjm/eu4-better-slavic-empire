@@ -27,13 +27,13 @@ country_decisions = {
 			OR = {
 				ai = no
 				AND = {
-					adm_tech = 14
+					adm_tech = 12
 					num_of_cities = 10
 				}
 			}
 		}
 		allow = {
-			adm_tech = 16
+			adm_tech = 14
 			is_subject = no
 			is_at_war = no
 			NOT = { exists = SSU }
