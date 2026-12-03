@@ -22,9 +22,14 @@ country_decisions = {
 				primary_culture = croatian_new
 				primary_culture = bulgarian_new
 			}
+			# The AI only aims for the union once it is a mid-game regional power,
+			# so neighbouring Slavic minors can still ally each other early on.
 			OR = {
 				ai = no
-				num_of_cities = 3
+				AND = {
+					adm_tech = 14
+					num_of_cities = 10
+				}
 			}
 		}
 		allow = {
