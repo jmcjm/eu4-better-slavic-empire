@@ -47,9 +47,13 @@ country_decisions = {
 				primary_culture = croatian_new
 				primary_culture = bulgarian_new
 			}
+			# The AI only aims for the empire once it has formed one of the unions;
+			# otherwise every Slavic AI claims the whole required area and refuses alliances.
 			OR = {
 				ai = no
-				num_of_cities = 3
+				tag = WSU
+				tag = ESU
+				tag = SSU
 			}
 		}
 		allow = {
