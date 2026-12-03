@@ -1,4 +1,4 @@
-#West_slavs_union
+#West Slavic Union
 
 graphical_culture = easterngfx
 
@@ -6,11 +6,88 @@ color = { 216 31 22 }
 
 historical_idea_groups = {
 	diplomatic_ideas
-	humanist_ideas	
+	humanist_ideas
 	trade_ideas
 	offensive_ideas
 	administrative_ideas
 	defensive_ideas
-	aristocracy_ideas	
+	aristocracy_ideas
 	quality_ideas
+}
+
+historical_units = {
+	bardiche_infantry
+	eastern_knights
+	slavic_stradioti
+	eastern_militia
+	hungarian_hussar
+	polish_musketeer
+	polish_hussar
+	polish_tercio
+	polish_winged_hussar
+	russian_lancer
+	russian_cuirassier
+	eastern_skirmisher
+	eastern_uhlan
+	eastern_carabinier
+	russian_mass
+}
+
+monarch_names = {
+	"Kazimierz #0" = 40
+	"Wladyslaw #0" = 40
+	"Zygmunt #0" = 30
+	"Boleslaw #0" = 30
+	"Jan #0" = 30
+	"Vaclav #0" = 25
+	"Przemysl #0" = 20
+	"Mieszko #0" = 20
+	"Stefan #0" = 15
+	"Henryk #0" = 15
+	"Karel #0" = 15
+	"Jiri #0" = 15
+	"Ludwik #0" = 10
+	"Aleksander #0" = 10
+	"Leszek #0" = 10
+	"Ottokar #0" = 10
+	"Jaroslav #0" = 10
+	"Michal #0" = 5
+	"August #0" = 5
+	"Stanislaw #0" = 5
+	"Ondrej #0" = 5
+	"Svatopluk #0" = 5
+	"Pribislav #0" = 5
+
+	"Jadwiga #0" = -1
+	"Anna #0" = -1
+	"Elzbieta #0" = -1
+	"Ludmila #0" = -1
+	"Katarzyna #0" = -1
+	"Zofia #0" = -1
+	"Dobrava #0" = -1
+	"Bona #0" = -1
+}
+
+leader_names = {
+	Zolkiewski Chodkiewicz Zamoyski Tarnowski Koniecpolski Sobieski Czarniecki Jablonowski
+	Potocki Lubomirski Ostrogski Wisniowiecki Sapieha Radziwill Poniatowski Kosciuszko
+	Zizka Prokop Rozmberk Lobkowicz Pernstejn Valdstejn Sternberk Kinsky
+	Thurzo Illeshazy Pongrac Rakoczi Tyszkiewicz Grzymala
+}
+
+ship_names = {
+	"Swiety Jerzy" "Swiety Wawrzyniec" "Krol Dawid" "Biala Orlica" "Czarny Orzel"
+	Wisla Odra Warta Bug Laba Vltava Morava Vah Hron
+	Krakow Gdansk Praha Brno Bratislava Poznan Warszawa Wroclaw Torun Olomouc
+	"Zygmunt August" "Jan Hus" "Boleslaw Chrobry" Smok Gryf Jastrzab
+}
+
+army_names = {
+	"Armia Koronna" "Armia Czeska" "Armia Slaska" "Armia Morawska"
+	"Armia Wielkopolska" "Armia Malopolska" "Armia Kaszubska" "Armia Slowacka"
+	"Armia of $PROVINCE$"
+}
+
+fleet_names = {
+	"Flota Baltycka" "Flota Gdanska" "Flota Pomorska"
 }

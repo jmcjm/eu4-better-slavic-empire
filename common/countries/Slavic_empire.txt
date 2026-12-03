@@ -1,4 +1,4 @@
-#Slavic_empire
+#Slavic Empire
 
 graphical_culture = easterngfx
 
@@ -6,11 +6,89 @@ color = { 36 136 192 }
 
 historical_idea_groups = {
 	diplomatic_ideas
-	humanist_ideas	
+	humanist_ideas
 	trade_ideas
 	offensive_ideas
 	administrative_ideas
 	defensive_ideas
-	aristocracy_ideas	
+	aristocracy_ideas
 	quality_ideas
+}
+
+historical_units = {
+	bardiche_infantry
+	druzhina_cavalry
+	slavic_stradioti
+	eastern_militia
+	muscovite_musketeer
+	muscovite_caracolle
+	muscovite_soldaty
+	muscovite_cossack
+	russian_petrine
+	russian_lancer
+	russian_green_coat
+	russian_cuirassier
+	eastern_skirmisher
+	eastern_uhlan
+	eastern_carabinier
+	russian_mass
+}
+
+monarch_names = {
+	"Ivan #0" = 30
+	"Vladimir #0" = 30
+	"Kazimierz #0" = 25
+	"Stefan #0" = 25
+	"Boleslaw #0" = 20
+	"Vaclav #0" = 20
+	"Dusan #0" = 20
+	"Yaroslav #0" = 20
+	"Svyatoslav #0" = 15
+	"Wladyslaw #0" = 15
+	"Simeon #0" = 15
+	"Tomislav #0" = 15
+	"Dmitriy #0" = 15
+	"Aleksandr #0" = 10
+	"Przemysl #0" = 10
+	"Lazar #0" = 10
+	"Mstislav #0" = 10
+	"Svatopluk #0" = 10
+	"Kresimir #0" = 5
+	"Mieszko #0" = 5
+	"Boris #0" = 5
+	"Pyotr #0" = 5
+	"Jan #0" = 5
+
+	"Ludmila #0" = -1
+	"Jadwiga #0" = -1
+	"Olga #0" = -1
+	"Jelena #0" = -1
+	"Anna #0" = -1
+	"Sofia #0" = -1
+	"Milica #0" = -1
+	"Dobrava #0" = -1
+}
+
+leader_names = {
+	Zolkiewski Sobieski Chodkiewicz Zizka Pozharsky Suvorov Kutuzov Bagration
+	Khmelnytsky Ostrozhsky Golitsyn Repnin Rumyantsev Zrinski Frankopan Jelacic
+	Brankovic Lazarevic Kotromanic Shishman Asen Kosciuszko Poniatowski Radziwill
+	Sapieha Zamoyski Rozmberk Valdstejn Thurzo Petrovic
+}
+
+ship_names = {
+	"Slavia" "Zjednoczenie" "Edinstvo" "Bratstvo" "Velikiy Knyaz"
+	Vistula Dnepr Dunav Volga Neva Labe Sava Morava Odra Don
+	Praha Krakow Kiev Moskva Beograd Zagreb Tarnovo Novgorod Minsk Gdansk
+	Perun Svarog Dazhbog Veles Stribog Svetovid
+}
+
+army_names = {
+	"Imperial Guard" "Army of the West Slavs" "Army of the East Slavs" "Army of the South Slavs"
+	"Army of the Vistula" "Army of the Dnieper" "Army of the Danube" "Army of the Volga"
+	"Army of $PROVINCE$"
+}
+
+fleet_names = {
+	"Baltic Fleet" "Black Sea Fleet" "Adriatic Fleet" "White Sea Fleet"
 }

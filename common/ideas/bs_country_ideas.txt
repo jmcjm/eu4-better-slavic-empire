@@ -1,0 +1,151 @@
+ESU_ideas = {
+	start = {
+		global_manpower_modifier = 0.2
+		land_forcelimit_modifier = 0.1
+	}
+
+	bonus = {
+		development_cost = -0.1
+	}
+
+	trigger = {
+		tag = ESU
+	}
+	free = yes
+
+	bs_esu_union_of_rus = {
+		stability_cost_modifier = -0.1
+	}
+	bs_esu_third_rome = {
+		tolerance_own = 1
+	}
+	bs_esu_streltsy = {
+		infantry_power = 0.1
+	}
+	bs_esu_pomestie = {
+		core_creation = -0.1
+	}
+	bs_esu_eastward_expansion = {
+		global_colonial_growth = 10
+	}
+	bs_esu_posolsky_prikaz = {
+		diplomatic_reputation = 1
+	}
+	bs_esu_general_staff = {
+		land_morale = 0.15
+	}
+}
+
+WSU_ideas = {
+	start = {
+		cavalry_power = 0.1
+		num_accepted_cultures = 1
+	}
+
+	bonus = {
+		land_morale = 0.1
+	}
+
+	trigger = {
+		tag = WSU
+	}
+	free = yes
+
+	bs_wsu_common_sejm = {
+		stability_cost_modifier = -0.1
+	}
+	bs_wsu_vistula_grain_trade = {
+		trade_efficiency = 0.1
+	}
+	bs_wsu_bohemian_mines = {
+		production_efficiency = 0.1
+	}
+	bs_wsu_war_wagons = {
+		infantry_power = 0.1
+	}
+	bs_wsu_jagiellonian_universities = {
+		technology_cost = -0.05
+	}
+	bs_wsu_danzig_shipyards = {
+		naval_forcelimit_modifier = 0.25
+	}
+	bs_wsu_west_slavic_brotherhood = {
+		global_unrest = -1
+	}
+}
+
+SSU_ideas = {
+	start = {
+		manpower_recovery_speed = 0.15
+		defensiveness = 0.1
+	}
+
+	bonus = {
+		land_morale = 0.1
+	}
+
+	trigger = {
+		tag = SSU
+	}
+	free = yes
+
+	bs_ssu_dusan_code = {
+		global_unrest = -1
+	}
+	bs_ssu_hajduk_bands = {
+		infantry_power = 0.1
+	}
+	bs_ssu_dalmatian_ports = {
+		trade_efficiency = 0.1
+	}
+	bs_ssu_military_frontier = {
+		fort_maintenance_modifier = -0.2
+	}
+	bs_ssu_balkan_mines = {
+		production_efficiency = 0.1
+	}
+	bs_ssu_ragusan_diplomacy = {
+		diplomatic_reputation = 1
+	}
+	bs_ssu_illyrian_movement = {
+		stability_cost_modifier = -0.1
+	}
+}
+
+SEM_ideas = {
+	start = {
+		global_manpower_modifier = 0.2
+		num_accepted_cultures = 2
+	}
+
+	bonus = {
+		development_cost = -0.1
+	}
+
+	trigger = {
+		tag = SEM
+	}
+	free = yes
+
+	bs_sem_pan_slavic_crown = {
+		global_unrest = -1
+	}
+	bs_sem_imperial_chancery = {
+		core_creation = -0.1
+	}
+	bs_sem_slavic_brotherhood = {
+		stability_cost_modifier = -0.1
+	}
+	bs_sem_imperial_host = {
+		land_forcelimit_modifier = 0.2
+	}
+	bs_sem_baltic_to_adriatic = {
+		trade_efficiency = 0.1
+	}
+	bs_sem_slavic_academies = {
+		technology_cost = -0.05
+	}
+	bs_sem_unbreakable_union = {
+		land_morale = 0.15
+	}
+}

@@ -1,3 +1,5 @@
+#South Slavic Union
+
 graphical_culture = easterngfx
 
 color = { 4 184 196 }
@@ -29,4 +31,63 @@ historical_units = {
 	eastern_carabinier
 	ottoman_new_model
 	ottoman_lancer
+}
+
+monarch_names = {
+	"Stefan #0" = 40
+	"Lazar #0" = 30
+	"Dusan #0" = 30
+	"Uros #0" = 25
+	"Tvrtko #0" = 25
+	"Petar #0" = 25
+	"Ivan #0" = 20
+	"Tomislav #0" = 20
+	"Kresimir #0" = 20
+	"Simeon #0" = 20
+	"Boris #0" = 15
+	"Djuradj #0" = 15
+	"Vukasin #0" = 15
+	"Zvonimir #0" = 10
+	"Branimir #0" = 10
+	"Mihailo #0" = 10
+	"Aleksandar #0" = 10
+	"Milutin #0" = 10
+	"Kaloyan #0" = 5
+	"Ivan Asen #0" = 5
+	"Nikola #0" = 5
+	"Pavle #0" = 5
+	"Marko #0" = 5
+
+	"Jelena #0" = -1
+	"Milica #0" = -1
+	"Katarina #0" = -1
+	"Mara #0" = -1
+	"Teodora #0" = -1
+	"Jelisaveta #0" = -1
+	"Ana #0" = -1
+	"Desislava #0" = -1
+}
+
+leader_names = {
+	Brankovic Lazarevic Hrebeljanovic Mrnjavcevic Nemanjic Kotromanic Kosaca Pavlovic
+	Zrinski Frankopan Jelacic Draskovic Keglevic Erdody Subic Nelipic
+	Shishman Asen Terter Sratsimir Balsic Crnojevic Petrovic Obrenovic
+	Karadjordjevic Hranic Sankovic Jaksic Belmuzevic Ugljesa
+}
+
+ship_names = {
+	"Sveti Vid" "Sveti Sava" "Sveti Djordje" "Sveti Nikola" "Sveti Vlaho"
+	Dunav Sava Drava Morava Neretva Drina Iskar Maritsa Una Bosna
+	Dubrovnik Split Zadar Kotor Sibenik Senj Varna Burgas Ulcinj Bar
+	Dusan Lazar Tvrtko Zvonimir Simeon Kaloyan
+}
+
+army_names = {
+	"Srpska Vojska" "Hrvatska Vojska" "Bosanska Vojska" "Bugarska Vojska"
+	"Zetska Vojska" "Dalmatinska Vojska" "Slavonska Vojska" "Krajiska Vojska"
+	"Vojska of $PROVINCE$"
+}
+
+fleet_names = {
+	"Jadranska Flota" "Crnomorska Flota" "Dunavska Flota"
 }

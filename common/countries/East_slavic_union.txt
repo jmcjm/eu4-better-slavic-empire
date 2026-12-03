@@ -1,3 +1,5 @@
+#East Slavic Union
+
 graphical_culture = easterngfx
 
 color = { 65 114 5 }
@@ -13,4 +15,82 @@ historical_idea_groups = {
 	maritime_ideas
 	economic_ideas
 	quality_ideas
+}
+
+historical_units = {
+	bardiche_infantry
+	druzhina_cavalry
+	slavic_stradioti
+	eastern_militia
+	muscovite_musketeer
+	muscovite_caracolle
+	muscovite_soldaty
+	muscovite_cossack
+	russian_petrine
+	russian_lancer
+	russian_green_coat
+	russian_cuirassier
+	eastern_skirmisher
+	eastern_uhlan
+	eastern_carabinier
+	russian_mass
+}
+
+monarch_names = {
+	"Ivan #0" = 40
+	"Vasiliy #0" = 30
+	"Dmitriy #0" = 30
+	"Fyodor #0" = 25
+	"Mikhail #0" = 25
+	"Aleksey #0" = 20
+	"Pyotr #0" = 20
+	"Yaroslav #0" = 20
+	"Vladimir #0" = 20
+	"Boris #0" = 15
+	"Aleksandr #0" = 15
+	"Konstantin #0" = 10
+	"Andrei #0" = 10
+	"Daniil #0" = 10
+	"Yuriy #0" = 10
+	"Svyatoslav #0" = 10
+	"Oleg #0" = 5
+	"Mstislav #0" = 5
+	"Semen #0" = 5
+	"Nikita #0" = 5
+	"Grigoriy #0" = 5
+	"Pavel #0" = 5
+	"Nikolai #0" = 5
+
+	"Yelena #0" = -1
+	"Sofia #0" = -1
+	"Anna #0" = -1
+	"Yekaterina #0" = -1
+	"Yelizaveta #0" = -1
+	"Mariya #0" = -1
+	"Olga #0" = -1
+	"Natalya #0" = -1
+}
+
+leader_names = {
+	Golitsyn Trubetskoy Sheremetev Dolgorukov Shuisky Romanov Vorotynsky Kurbsky
+	Odoevsky Pozharsky Repnin Saltykov Rumyantsev Suvorov Kutuzov Bagration
+	Ostrozhsky Vishnevetsky Sapieha Radziwill Khmelnytsky Mazepa Doroshenko Sahaidachny
+	Chartoryisky Zbarazhsky Sanguszko Lyubomirsky Tyshkevich Khodkevich
+}
+
+ship_names = {
+	"Svyatoy Pyotr" "Svyatoy Pavel" "Sv. Andrei" "Sv. Nikolai" "Sv. Georgiy"
+	Poltava Azov Ingermanland Moskva Kiev Novgorod Minsk Smolensk Vitebsk
+	Polotsk Chernigov Ryazan Tver Pskov Volga Dnepr Don Neva Dvina Pripyat
+	Slava Pobeda Druzhba Edinstvo Bogatyr Vityaz
+}
+
+army_names = {
+	"Moskovskaya Armiya" "Kievskaya Armiya" "Novgorodskaya Armiya" "Belorusskaya Armiya"
+	"Smolenskaya Armiya" "Ryazanskaya Armiya" "Dneprovskaya Armiya" "Volzhskaya Armiya"
+	"Armiya of $PROVINCE$"
+}
+
+fleet_names = {
+	"Baltiyskiy Flot" "Chernomorskiy Flot" "Kaspiyskiy Flot" "Belomorskiy Flot"
 }
